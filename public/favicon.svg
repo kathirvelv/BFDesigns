@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#1A1614"/>
+  <rect x="6" y="6" width="52" height="52" rx="12" stroke="#B8966E" stroke-width="1.25" stroke-opacity="0.7"/>
+  <!-- Stylized monogram B + F interlocking geometric emblem -->
+  <path d="M19 18H28.5C32.4 18 35 20.1 35 23.4C35 25.8 33.4 27.6 31.1 28.3C34.1 28.9 36.1 31.1 36.1 34.1C36.1 38 33.1 40.5 28.6 40.5H19V18Z" stroke="#FAF8F5" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M23.5 28.2H29.4" stroke="#FAF8F5" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M39.5 18H48.5M39.5 18V40.5M39.5 28.2H46.5" stroke="#B8966E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="48.5" r="1.75" fill="#B8966E"/>
+</svg>
